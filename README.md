@@ -1,235 +1,212 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:081712,50:0f2b1f,100:12351f&height=210&section=header&text=Gohar%20Fatima&fontColor=7CFFB2&fontSize=55&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Computer%20Vision&descAlignY=58&descSize=18&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:203a5e,100:0e2d52&height=180&section=header&text=Gohar%20Fatima&fontColor=7dd3fc&fontSize=48&animation=fadeIn&fontAlignY=40&desc=AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=16&descAlign=50" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=5EA8FF&center=true&vCenter=true&width=700&lines=Hi+there%2C+I'm+Gohar...;AI%2FML+Engineer+%7C+Full+Stack+Developer;BSCS+Graduate+%40+Islamia+University+of+Bahawalpur;Turning+Trained+Models+Into+Shipped+Products;Deep+Learning+%7C+Generative+AI+%7C+Full-Stack+Dev" alt="Typing SVG" />
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gohar-fatima-4b2a06284)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=7CFFB2)](https://github.com/GoharCh453)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:goharfatima798@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=GoharCh453&style=for-the-badge&color=7CFFB2&label=PROFILE+VIEWS)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Gohar;AI%2FML+Engineer+%7C+Full-Stack+Developer;Deep+Learning+%7C+Computer+Vision+%7C+Generative+AI" alt="Typing SVG" />
 
 <br/>
 
-![Open to Work](https://img.shields.io/badge/Open%20to%20Work-AI%2FML%20%26%20Full--Stack%20Roles-brightgreen?style=for-the-badge)
-![Based in](https://img.shields.io/badge/Based%20in-Bahawalpur%2C%20Pakistan-orange?style=for-the-badge)
-![Education](https://img.shields.io/badge/BSCS-2022--2026-blue?style=for-the-badge)
+<a href="https://www.linkedin.com/in/gohar-fatima-4b2a06284/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/GoharCh453"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="mailto:goharfatima798@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://gohar-portfolio-omega.vercel.app"><img src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+<img src="https://komarev.com/ghpvc/?username=GoharCh453&style=for-the-badge&color=22D3EE&label=PROFILE+VIEWS" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Open%20to%20Work-AI%2FML%20%26%20Full--Stack-brightgreen?style=flat-square" />
+<img src="https://img.shields.io/badge/Based%20in-Bahawalpur%2C%20Pakistan-orange?style=flat-square" />
+<img src="https://img.shields.io/badge/BSCS-2022%E2%80%932026-blue?style=flat-square" />
 
 </div>
 
----
+<br/>
 
-```python
-# ───────────────────────────────────────────────
-class GoharFatima:
-
-    def __init__(self):
-        self.role       = "AI/ML Engineer & Full-Stack Developer"
-        self.education  = "BSCS — Islamia University of Bahawalpur (2022–2026)"
-        self.location   = "📍 Bahawalpur, Punjab, Pakistan"
-
-    @property
-    def focus(self):
-        return {
-            "Computer Vision" : ["CNN", "OpenCV", "Image Classification"],
-            "Generative AI"   : ["Google Gemini", "Prompt Design"],
-            "Full-Stack"      : ["React", "Django REST", "REST APIs"],
-        }
-
-    @property
-    def currently(self):
-        return [
-            "Shipping AI-powered web apps end-to-end",
-            "Exploring deeper CV architectures",
-            "Open to AI/ML & Full-Stack roles",
-        ]
-
-    def mission(self):
-        return "🌿 Take a trained model out of the notebook and put it in someone's hands."
-
-# ───────────────────────────────────────────────
-me = GoharFatima()
-print(me.mission())
-# 🌿 Take a trained model out of the notebook and put it in someone's hands.
+```yaml
+identity:
+  name:       "Gohar Fatima"
+  location:   "Bahawalpur, Pakistan"
+  role:       "AI/ML Engineer & Full-Stack Developer"
+  education:  "BSCS — Islamia University of Bahawalpur (2022–2026)"
+  certifications:
+    - "AI/ML — Innoverse (2026)"
+    - "JavaScript Full Stack — NAVTTC (2024)"
+  focus:
+    - "Deep Learning & Computer Vision"
+    - "AI Chatbots & NLP"
+    - "Workflow Automation (n8n)"
+    - "Full-Stack Development (React, Next.js, Node.js)"
+  currently_seeking: "AI/ML Engineer or Full-Stack Developer role"
+  fun_fact:   "My CNN model detects plant diseases with 96% accuracy 🌿"
 ```
 
 ---
 
-## 💫 About Me
+## About Me
 
-Computer Science graduate (BSCS, 2022–2026) from The Islamia University of Bahawalpur, passionate about Artificial Intelligence, Machine Learning, and full-stack web development. I enjoy building intelligent applications that solve real-world problems — the kind that go from a trained model in a notebook to a working interface someone can actually open and use.
+I'm a Computer Science graduate (BSCS, 2022–2026) from Bahawalpur, Pakistan, with a strong foundation in AI, Machine Learning, and Full-Stack Development.
 
-I've built a deep learning system for plant disease detection (CNN-based image classification), AI-powered platforms using Google Gemini for recipe generation and mock interview coaching, and conversational chatbots — all wrapped in modern, responsive full-stack interfaces.
+My Final Year Project, **Leaf Detect and Cure**, is what I'm proudest of — a CNN-based deep learning system that detects plant diseases from leaf images and suggests cures, achieving **96% accuracy**. I've also built AI chatbots, web applications, and explored workflow automation with n8n.
 
-🔹 Open to internships, entry-level AI/ML roles, and collaborative projects — let's connect!
+I enjoy turning a trained model or an idea into something people can actually use — from the CNN architecture to the interface someone opens and interacts with.
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/5%2B-AI%2FML%20Projects%20Shipped-7CFFB2?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/2-Gemini%20Powered%20Apps-5EA8FF?style=for-the-badge&labelColor=0d1117"/>
-<img src="https://img.shields.io/badge/Model%20→%20Product-Full%20Pipeline-7CFFB2?style=for-the-badge&labelColor=0d1117"/>
-
-</div>
+📍 Open to **AI/ML Engineer** and **Full-Stack Developer** roles, and always happy to connect on interesting projects.
 
 ---
 
-## 🚀 Pinned Projects
+## Pinned Projects
 
-<details open>
-<summary><b>🌿 Leaf Detect & Cure — AI-Based Plant Disease Detection System</b></summary>
-<br/>
-
-A deep learning web application that detects plant diseases from leaf images using a Convolutional Neural Network (CNN). Classifies leaves as Leaf Blight, Rust, Early Blight, or Healthy, displays a confidence score, and surfaces disease information through an interactive interface — plus an integrated AI chatbot and an admin oversight panel with audit logs.
-
-`Python` `TensorFlow` `Keras` `CNN` `OpenCV` `Streamlit`
-</details>
-
-<details>
-<summary><b>👨‍🍳 ChefAI — AI Recipe Generation Platform</b></summary>
-<br/>
-
-Type a dish, get a full recipe back — ingredients, steps, and nutrition — generated live by Google Gemini. Has a community "Explore" feed with likes, bookmarks, and a trending algorithm driven by that engagement.
-
-`React (Vite)` `Django REST` `Gemini API` `JWT Auth` `PostgreSQL`
-</details>
-
-<details>
-<summary><b>🎯 AI Interview Coach — Mock Interview Platform</b></summary>
-<br/>
-
-Gemini runs the interview itself — adaptive follow-up questions, resume-aware question generation, and per-answer scoring on accuracy and communication. A small TensorFlow model adds a secondary confidence score, OpenCV watches the webcam feed for face presence, and everything ends in a generated PDF scorecard.
-
-`React (Vite)` `Django REST` `Gemini API` `TensorFlow` `OpenCV` `ReportLab`
-</details>
-
-<details>
-<summary><b>🤖 AI Chatbot Assistant</b></summary>
-<br/>
-
-A conversational assistant wired into an external AI API — the project that taught me prompt handling and keeping context across a multi-turn chat interface.
-
-`Python` `AI API Integration` `Streamlit`
-</details>
-
-<details>
-<summary><b>🛒 E-Commerce Management System</b></summary>
-<br/>
-
-Full Django build with auth, product/cart management, and an admin dashboard — the "boring but essential" full-stack fundamentals project.
-
-`Python` `Django` `Bootstrap` `SQLite`
-</details>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="160"><b>🧠 Languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<td width="50%" valign="top">
+
+### 🌿 Leaf Detect and Cure
+**Final Year Project**
+
+Deep learning web app that detects plant diseases from leaf images and suggests cures. CNN model with image preprocessing and data augmentation — **96% accuracy** classifying diseased vs. healthy leaves.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
+[![View Repo](https://img.shields.io/badge/View-Repo-22D3EE?style=for-the-badge&logo=github&logoColor=black)](https://github.com/GoharCh453)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍲 Recipe Sharing Application
+
+Platform for users to share, discover, and bookmark recipes — with user authentication, recipe upload, search, and comments.
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/> <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white"/>
+
+[![View Repo](https://img.shields.io/badge/View-Repo-22D3EE?style=for-the-badge&logo=github&logoColor=black)](https://github.com/GoharCh453)
+
 </td>
 </tr>
 <tr>
-<td align="center"><b>🤖 AI / Machine Learning</b></td>
-<td>
+<td width="50%" valign="top">
+
+### 🤖 AI Chatbot Application
+
+Interactive chatbot for user assistance built with NLP and machine learning, answering user queries in real time.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/> <img src="https://img.shields.io/badge/NLP-333333?style=flat-square"/>
+
+[![View Repo](https://img.shields.io/badge/View-Repo-22D3EE?style=for-the-badge&logo=github&logoColor=black)](https://github.com/GoharCh453)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛍️ E-Commerce Website
+**Clothing Store**
+
+Responsive online clothing store with product listing, cart, and checkout — integrated payment gateway and admin dashboard.
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/> <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white"/>
+
+[![View Repo](https://img.shields.io/badge/View-Repo-22D3EE?style=for-the-badge&logo=github&logoColor=black)](https://github.com/GoharCh453)
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+
+**AI / Machine Learning**
+
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td align="center"><b>✨ Generative AI</b></td>
-<td>
-<img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI%20API%20Integration-10A37F?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prompt%20Engineering-7CFFB2?style=flat-square&logoColor=black"/>
-</td>
-</tr>
-<tr>
-<td align="center"><b>🧩 Frameworks & Databases</b></td>
-<td>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+
+**Web Development**
+
 <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white"/>
 <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
+**Databases**
+
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white"/>
-</td>
-</tr>
-<tr>
-<td align="center"><b>🚀 Tools & Deployment</b></td>
-<td>
+
+**Tools & Deployment**
+
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white"/>
 <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white"/>
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white"/>
 
 </div>
 
 ---
 
-## 📊 GitHub Analytics
+## Education & Certifications
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=GoharCh453&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=7CFFB2&icon_color=5EA8FF&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GoharCh453&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=7CFFB2"/>
+### 🎓 Education
 
-<br/>
+<img src="https://img.shields.io/badge/BSCS-The%20Islamia%20University%20of%20Bahawalpur-1e3a8a?style=for-the-badge&logo=googlescholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/2022–2026-blue?style=for-the-badge"/>
 
-<img src="https://streak-stats.demolab.com/?user=GoharCh453&theme=radical&hide_border=true&background=0d1117&ring=5EA8FF&fire=7CFFB2&currStreakLabel=7CFFB2"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=GoharCh453&theme=radical&no-frame=true&no-bg=true&row=1&column=6&margin-w=8&margin-h=8"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=GoharCh453&bg_color=0d1117&color=7CFFB2&line=5EA8FF&point=7CFFB2&area=true&hide_border=true"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-![Contribution Snake](https://raw.githubusercontent.com/GoharCh453/GoharCh453/output/github-contribution-grid-snake-dark.svg)
-
-*🐍 Snake animation needs a one-time GitHub Actions setup — ask me and I'll walk you through the 2-minute config, or skip it and everything above still works without it.*
-
-</div>
-
----
-
-<div align="center">
-
-**Thanks for stopping by — always up for a conversation about AI, or a good code review.**
-<br/>
-⭐️ If any of this looks useful to you, a follow or a star goes a long way.
+<sub>**Coursework:** Data Structures & Algorithms · Database Systems · Operating Systems · Computer Networks · Artificial Intelligence · Web Engineering · Linear Algebra · Statistics</sub>
 
 <br/><br/>
 
-> *"Turning trained models into tools people can actually use."*
+### 📜 Certifications
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:12351f,50:0f2b1f,100:081712&height=120&section=footer" width="100%"/>
+<img src="https://img.shields.io/badge/AI%2FML-Innoverse%20(2026)-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript%20Full%20Stack-NAVTTC%20(2024)-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+
+</div>
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+
+### 🔥 Contribution Streak
+
+<img src="https://streak-stats.demolab.com/?user=GoharCh453&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+### 📈 Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=GoharCh453&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for stopping by.** If any of my projects are useful to you, a ⭐ goes a long way — and I'm always up for a conversation about AI or a good code review.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e2d52,50:203a5e,100:0f0c29&height=100&section=footer" width="100%"/>
 
 </div>
